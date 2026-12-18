@@ -9,7 +9,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
-$kernel = "$KaggleUser/novartis-breastcancer-t4-check"
+$kernel = "$KaggleUser/novartis-breast-cancer-t4-check"
 $runDir = Join-Path $root 'runs/t4-check'
 $artifactDir = Join-Path $root 'artifacts/t4-check'
 

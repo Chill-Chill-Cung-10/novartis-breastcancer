@@ -15,7 +15,7 @@ flowchart LR
 ## Kiểm tra quyền truy cập
 
 - GitHub MCP dùng tài khoản `nWind9218` từ GitHub CLI trên máy này. MCP có quyền đọc. Thao tác ghi lên [repo riêng tư](https://github.com/nWind9218/novartis-breastcancer) dùng Git. Mở lại Codex hoặc mở phiên mới để nạp cấu hình MCP.
-- Kaggle CLI dùng đăng nhập qua trình duyệt với `uvx --with six kaggle==2.2.5 auth login`. Kaggle MCP dùng máy chủ chính thức `https://www.kaggle.com/mcp` và có luồng xác thực riêng trong Codex. Xem [tài liệu Kaggle MCP](https://www.kaggle.com/docs/mcp) nếu cần xác thực bằng token. Giữ thông tin xác thực trên máy và ngoài repo.
+- Kaggle CLI dùng đăng nhập qua trình duyệt với `uvx --with six kaggle==2.2.5 auth login`. Trên máy này, Kaggle MCP dùng máy chủ chính thức `https://www.kaggle.com/mcp` và lấy thông tin xác thực từ phiên Kaggle CLI qua trình trợ giúp cục bộ của Codex. Giữ thông tin xác thực trên máy và ngoài repo. [Tài liệu Kaggle MCP](https://www.kaggle.com/docs/mcp)
 - Mở [trang dữ liệu cuộc thi](https://www.kaggle.com/competitions/novartis-breastcancer/data) để xác nhận quyền tham gia. Kiểm tra danh sách tệp bằng `uvx --with six kaggle==2.2.5 competitions files -c novartis-breastcancer`.
 
 ## Chạy thử GPU T4
