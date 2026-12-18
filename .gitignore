@@ -1,0 +1,14 @@
+.env
+.env.*
+kaggle.json
+.kaggle/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+/data/
+/artifacts/
+/runs/
+*.zip
+*.pt
+*.pth
+*.ckpt
